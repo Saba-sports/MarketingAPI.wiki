@@ -1,0 +1,35 @@
+﻿[Home](https://github.com/Saba-sports/OddsDirectAPI/wiki)
+
+[Setup and Authentication](/Saba-sports/MarketingAPI/wiki/Setup-and-Authentication)
+- [login API](/Saba-sports/OddsDirectAPI/wiki/Login-API)
+- [refreshToken API](/Saba-sports/OddsDirectAPI/wiki/RefreshToken-API)
+
+[API Usage](/Saba-sports/OddsDirectAPI/wiki/API-usage)
+
+[Odata Query](/Saba-sports/OddsDirectAPI/wiki/Odata-Query)
+
+[Exception](/Saba-sports/MarketingAPI/wiki/Exception)
+
+### System
+- [GetMaintenanceTime](/Saba-sports/OddsDirectAPI/wiki/GetMaintenanceTime)
+
+### SportsBook
+
+- [GetSports](/Saba-sports/OddsDirectAPI/wiki/GetSports)
+- [GetLeagues](/Saba-sports/OddsDirectAPI/wiki/GetLeagues)
+- [GetEvents](/Saba-sports/OddsDirectAPI/wiki/GetEvents)
+- [GetMarkets](/Saba-sports/OddsDirectAPI/wiki/GetMarkets)
+- [GetOutrights](/Saba-sports/OddsDirectAPI/wiki/GetOutrights)
+- [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
+- [GetStreaming](/Saba-sports/OddsDirectAPI/wiki/GetStreaming)
+
+### Reference
+- [Sport Table](/Saba-sports/OddsDirectAPI/wiki/Sport-Table)
+- [Language Table](/Saba-sports/OddsDirectAPI/wiki/Language-Table)
+- [Country Table](/Saba-sports/OddsDirectAPI/wiki/Country-Table)
+- [Currency Table](/Saba-sports/OddsDirectAPI/wiki/Currency-Table)
+- [Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)
+- [BetType Selection Information](/Saba-sports/OddsDirectAPI/wiki/BetType-Selection-Information)
+- [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E-Sports-Group-Enumeration)
+- [Event Time Parameter Enumeration](/Saba-sports/OddsDirectAPI/wiki/Event-Time-Parameter-Enumeration)
+- [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
