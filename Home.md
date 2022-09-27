@@ -1,10 +1,9 @@
-**Saba** has industry-leading sports betting offers covering more than 60 sports, with 100 thousands of events and markets offered for in-play betting per month. We pay attention to every sporting event and take quick and good actions to help our operators maintain good products and profitable profits for their businesses.
+Marketing API offers 60+ sports, and thousands of events and markets per month. The usage of the API is for promoting marketing purposes. You can use it on your front page or any place you want, even on chatting apps like Telegram, to introduce your clients to play and stand more time on your website. The document aims to provide information on the specifics of the Marketing API. Operators and developers could understand how to utilize this API to build nice and customized end-user-facing sports applications
 
-The document aims to provide information on the specifics of the Marketing API. Operators and developers could understand how to utilize this API to build nice and customized end-user-facing sports applications. More specifically, we will focus on:
-
-* How to set up and authenticate to start developing and running applications.
-* How to build queries.
-* How to read the response payload.
+#### ★ The Marketing API supports the following features:
+* The data of events & delaying markets can be obtained by Marketing API
+* Support team/league logo icon
+* Support live score
 
 
 ## What's new
