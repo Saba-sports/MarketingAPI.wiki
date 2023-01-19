@@ -241,7 +241,7 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td rowspan="6">Handball<br>手球</td>
+        <td rowspan="6">Handball</td>
         <td rowspan="6">24</td>
         <td rowspan="6">2</td>
         <td>0</td>
@@ -269,7 +269,7 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td rowspan="6">Rugby<br>橄榄球</td>
+        <td rowspan="6">Rugby</td>
         <td rowspan="6">26</td>
         <td rowspan="6">2</td>
         <td>0</td>
@@ -296,7 +296,7 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td rowspan="6">Ice Hockey<br>冰上曲棍球</td>
+        <td rowspan="6">Ice Hockey</td>
         <td rowspan="6">4</td>
         <td rowspan="6">3</td>
         <td>1</td>
