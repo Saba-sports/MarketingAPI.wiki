@@ -246,17 +246,17 @@
         <td rowspan="6">2</td>
         <td>0</td>
         <td>true</td>
-        <td>中場休息</td>
+        <td> H. Time </td>
     </tr>
     <tr>
         <td>1</td>
         <td>false</td>
-        <td>上半场 1st Half</td>
+        <td>1st Half</td>
     </tr>
     <tr>
         <td>2</td>
         <td>false</td>
-        <td>下半场 2nd Half</td>
+        <td>2nd Half</td>
     </tr>
 </table>
 <table>
