@@ -4,6 +4,7 @@
 | 2 | Odd/Even | h : for odd  <br> a : for even |
 | 3 | Over/Under | h : for over  <br> a : for under |
 | 5 | FT.1X2 | 1 : for home team <br> x : for draw <br> 2 : for away team|
+| 6 | Total Goal | 0-1 : for 0-1 goal <br> 2-3 : for 2-3 goal <br> 4-6 : for 4-6 goal <br> 7-over for 7-over goal |
 | 7 | 1H Handicap | h : for home team <br> a : for away team |
 | 8 | 1H Over/Under | h : for over <br> a : for under |
 | 12 | 1H Odds/Even | h : for odd <br> a : for even |
