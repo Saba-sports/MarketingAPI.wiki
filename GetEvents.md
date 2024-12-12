@@ -67,7 +67,11 @@ Authorization: Bearer {JWT token}
         "volleyBallInfo": VolleyballInfo | null,
         "footballInfo": FootballInfo | null,
         "tableTennisInfo": TableTennisInfo | null,
-        "badmintonInfo": BadmintonInfo | null
+        "badmintonInfo": BadmintonInfo | null,
+        "kabaddiInfo": KabaddiInfo | null,
+        "leagueGroupingSort": string | null,
+        "leagueGroupingName": string | null,
+        "leagueGroupingId": string | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -108,6 +112,10 @@ Authorization: Bearer {JWT token}
 |footballInfo|FootballInfo|Specifies the information of the Football.|No|—|
 |tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
 |badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
+|kabaddiInfo|KabaddiInfo|Specifies the information of the KabaddiInfo.|No|—|
+|leagueGroupingSort|string|Specifies the sort of the league grouping.|No|-|
+|leagueGroupingName|string|Specifies the name of the league grouping.|No|-|
+|leagueGroupingId|string|Specifies the id of the league grouping.|No|-|
 
 #### **TeamInfo**
 ```
