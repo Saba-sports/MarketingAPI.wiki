@@ -1,4 +1,4 @@
-This API is to get event information and including some market information. (Market only return main bet type) [MainBetType](/Saba-sports/OddsDirectAPI/wiki/MainBetType)
+This API is to get event information and including some market information. (Market only return main bet type) [MainBetType](/Saba-sports/MarketingAPI/wiki/MainBetType)
 
 ## Request
 ```http request
