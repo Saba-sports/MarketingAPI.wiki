@@ -32,3 +32,4 @@
 - [E-Sports Group Enumeration](/Saba-sports/MarketingAPI/wiki/E-Sports-Group-Enumeration)
 - [Event Time Parameter Enumeration](/Saba-sports/MarketingAPI/wiki/Event-Time-Parameter-Enumeration)
 - [Event and Market Status Information](/Saba-sports/MarketingAPI/wiki/Event-Market-Status-Description)
+- [Main Bet Type](/Saba-sports/MarketingAPI/wiki/MainBetType)
